@@ -1,0 +1,43 @@
+
+table {
+    width: 100%;
+    text-align: center;
+    background-color: white;
+}
+
+table,th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+th, td {
+    padding : 10px;
+}
+
+th {
+    background-color: #292929;
+    color: white;
+}
+
+/*BRUTE FORCE*/
+tr:nth-child(2n) {
+    background-color: lightgrey;
+}
+/*BRUTE FORCE*/
+
+tr:nth-child(16n) {
+    background-color: white;
+}
+
+tr:nth-child(16n+2) {
+    background-color: red;
+    color: white;
+}
+
+tr:nth-child(15n) {
+    background-color: blue;
+    color: white;
+}
+
+tr:nth-child(16n)>td:nth-child(3n){
+    background-color: violet;
+}
